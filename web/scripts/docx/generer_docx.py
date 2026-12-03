@@ -33,6 +33,18 @@ DOCUMENTS = [
             ("POINTAGE : ", "10 points. Répondez directement sur cette feuille."),
         ],
     },
+    {
+        "source": WEB.parent / "code/examens/formatif_3_1p6/partie-papier.md",
+        "sortie": "420-1P6-A26-Formatif3-Partie-papier.docx",
+        "titre": "EXAMEN FORMATIF 3 - PARTIE PAPIER",
+        "sous_titre": "Formatif",
+        "session": "Automne 2026",
+        "instructions": [
+            ("DURÉE : ", "20 minutes maximum. La partie papier est remise avant de commencer la partie sur ordinateur."),
+            ("MATÉRIEL PERMIS : ", "aucun (pas de notes, d'ordinateur ni de calculatrice)."),
+            ("POINTAGE : ", "10 points. Répondez directement sur cette feuille."),
+        ],
+    },
 ]
 
 LARGEUR_PAGE = 9360
